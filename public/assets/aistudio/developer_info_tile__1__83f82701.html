@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,1,0&amp;display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+    .material-symbols-rounded {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      overflow: hidden;
+      white-space: nowrap;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    }
+    /* M3 Expressive Spring Motion */
+    .m3-spring {
+      transition:
+        transform 380ms cubic-bezier(0.34, 1.56, 0.64, 1),
+        border-radius 320ms cubic-bezier(0.2, 0.8, 0.2, 1),
+        background-color 200ms ease;
+    }
+    .m3-spring:hover {
+      transform: translateY(-1px) scale(1.015);
+    }
+    .m3-spring:active {
+      transform: scale(0.96);
+    }
+    .m3-pill-morph:hover {
+      border-radius: 20px;
+    }
+    .m3-pill-morph:active {
+      border-radius: 16px;
+    }
+    .m3-emblem {
+      transition: transform 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .dev-tile:hover .m3-emblem {
+      transform: rotate(12deg) scale(1.04);
+    }
+  </style>
+</head>
+<body class="min-h-[884px] flex items-center justify-center p-3" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <article class="dev-tile relative w-full overflow-hidden rounded-[30px] border border-[#DCE2F0] bg-[#F4F6FC] p-5 text-[#141926] select-none" aria-label="Developer Information: Mahim Hasan, Developer of ClipVault">
+    <!-- Subtle M3 Expressive Geometric Watermark (echoes ClipVault's concentric arc language) -->
+    <svg class="pointer-events-none absolute -right-10 -top-10 h-52 w-52 text-[#0057D8]/[0.07]" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+      <rect x="24" y="24" width="152" height="152" rx="48" stroke="currentColor" stroke-width="1.5"></rect>
+      <rect x="50" y="50" width="100" height="100" rx="32" stroke="currentColor" stroke-width="1.5"></rect>
+      <circle cx="100" cy="100" r="24" stroke="currentColor" stroke-width="1.5"></circle>
+    </svg>
+
+    <!-- Top Row: Expressive Clover/Squircle Emblem + Identity -->
+    <div class="relative z-10 flex items-center gap-4">
+      <!-- Unique M3 Expressive 4-Leaf Clover / Soft-Scallop Emblem -->
+      <div class="relative flex h-[72px] w-[72px] shrink-0 items-center justify-center">
+        <!-- Outer subtle orbital ring -->
+        <svg class="absolute inset-0 h-full w-full" viewBox="0 0 72 72" fill="none" aria-hidden="true">
+          <circle cx="36" cy="36" r="33" stroke="#E2E7F4" stroke-width="4"></circle>
+          <path d="M 14 12 A 33 33 0 0 1 60 12" stroke="#4A5578" stroke-width="4" stroke-linecap="round" opacity="0.75"></path>
+        </svg>
+
+        <!-- Expressive 8-lobed soft shape -->
+        <svg class="m3-emblem absolute h-[52px] w-[52px] text-[#0057D8]" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+          <path d="M32 3c4.2 0 7.6 2.8 10.6 4.7 3 1.9 7.2 2.4 9.9 5.1s3.2 6.9 5.1 9.9c1.9 3 4.7 6.4 4.7 10.6s-2.8 7.6-4.7 10.6c-1.9 3-2.4 7.2-5.1 9.9s-6.9 3.2-9.9 5.1c-3 1.9-6.4 4.7-10.6 4.7s-7.6-2.8-10.6-4.7c-3-1.9-7.2-2.4-9.9-5.1s-3.2-6.9-5.1-9.9C4.5 40.9 1.7 37.5 1.7 33.3s2.8-7.6 4.7-10.6c1.9-3 2.4-7.2 5.1-9.9s6.9-3.2 9.9-5.1C24.4 5.8 27.8 3 32 3Z"></path>
+        </svg>
+
+        <!-- Center Developer Icon -->
+        <span class="material-symbols-rounded relative z-10 text-[24px] text-white" aria-hidden="true">
+          terminal
+        </span>
+      </div>
+
+      <!-- Right Text Stack -->
+      <div class="min-w-0 flex-1">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[13px] font-semibold tracking-[0.01em] text-[#0057D8]">
+            Developer Information
+          </span>
+          <span id="dev-status-pill" class="inline-flex items-center gap-1 rounded-full bg-[#DCE4FF] px-2.5 py-0.5 text-[11px] font-semibold text-[#0D1B3E] transition-opacity duration-200">
+            <span class="h-1.5 w-1.5 rounded-full bg-[#0057D8]"></span>
+            ClipVault
+          </span>
+        </div>
+
+        <h2 class="mt-0.5 truncate text-[22px] font-bold leading-tight tracking-[-0.02em] text-[#0D1B3E]">
+          Mahim Hasan
+        </h2>
+
+        <p class="mt-0.5 truncate text-[14px] font-medium text-[#4F5666]">
+          Developer of ClipVault
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom Row: Asymmetric M3 Expressive Action Cluster -->
+    <div class="relative z-10 mt-5 flex items-stretch gap-2.5">
+      <!-- Primary Tonal Pill -->
+      <a href="https://mahim.qzz.io" target="_blank" rel="noopener noreferrer" onclick="showFeedback(&#39;Opening mahim.qzz.io&#39;)" class="m3-spring m3-pill-morph flex flex-1 items-center gap-3 rounded-full bg-[#DCE4FF] px-4 py-3 text-left text-[#0D1B3E] no-underline hover:bg-[#D0DCFF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0057D8]">
+        <span class="material-symbols-rounded text-[24px] text-[#0057D8]" aria-hidden="true">
+          language
+        </span>
+        <span class="flex flex-col leading-tight">
+          <span class="text-[14px] font-semibold">Website</span>
+          <span class="text-[11px] font-medium text-[#3B4B75]">mahim.qzz.io</span>
+        </span>
+      </a>
+
+      <!-- Secondary Expressive Tonal Pill -->
+      <button type="button" onclick="showFeedback(&#39;Contacting Mahim Hasan&#39;)" class="m3-spring m3-pill-morph flex items-center gap-2.5 rounded-full bg-[#E6E0FF] px-4 py-3 text-left text-[#1D1538] hover:bg-[#DBD3FC] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0057D8]">
+        <span class="material-symbols-rounded text-[20px] text-[#4C3B9E]" aria-hidden="true">
+          mail
+        </span>
+        <span class="flex flex-col leading-tight">
+          <span class="text-[14px] font-semibold">Contact</span>
+          <span class="text-[11px] font-medium text-[#4A416E]">Say Hello</span>
+        </span>
+      </button>
+
+      <!-- Compact Icon Button -->
+      <button type="button" onclick="showFeedback(&#39;Link copied!&#39;)" aria-label="Share developer profile" class="m3-spring m3-pill-morph flex w-[54px] shrink-0 items-center justify-center rounded-full bg-[#E1E9FA] text-[#0D1B3E] hover:bg-[#D4E0F7] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0057D8]">
+        <span class="material-symbols-rounded text-[20px]" aria-hidden="true">
+          share
+        </span>
+      </button>
+    </div>
+  </article>
+
+  <script>
+    let feedbackTimer = null;
+    function showFeedback(message) {
+      const pill = document.getElementById('dev-status-pill');
+      if (!pill) return;
+      pill.textContent = message;
+      clearTimeout(feedbackTimer);
+      feedbackTimer = setTimeout(() => {
+        pill.innerHTML = '<span class="h-1.5 w-1.5 rounded-full bg-[#0057D8]"></span> ClipVault';
+      }, 1800);
+    }
+  </script>
+
+
+</body></html>

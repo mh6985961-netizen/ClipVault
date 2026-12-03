@@ -1,0 +1,50 @@
+# ClipVault ART Baseline Profile (Static Human-Readable Format)
+# Covers cold-start bootstrap, Room + DataStore initialization, Compose theme resolution,
+# Home feed LazyColumn rendering, floating navigation dock, and Quick Bubble overlay hot paths.
+# Compiled by AGP into assets/dexopt/baseline.prof for release builds (and verified via :app:compileReleaseArtProfile).
+# Note: For full runtime-profiled rules including Jetpack Compose internals, complement with
+# a Macrobenchmark BaselineProfileGenerator run on a physical device or Android Studio emulator.
+
+# --- Cold Start & DI Container ---
+Lcom/example/ClipVaultApplication;
+HSPLcom/example/ClipVaultApplication;->**(**)**
+Lcom/example/MainActivity;
+HSPLcom/example/MainActivity;->**(**)**
+Lcom/example/di/DefaultAppContainer;
+HSPLcom/example/di/DefaultAppContainer;->**(**)**
+
+# --- Synchronous Startup Snapshots & Room Persistence ---
+HSPLcom/example/data/preferences/UserPreferencesRepository;->**(**)**
+HSPLcom/example/data/preferences/PowerToolsRepository;->**(**)**
+HSPLcom/example/data/quickbubble/QuickBubblePreferencesRepository;->**(**)**
+HSPLcom/example/data/local/ClipVaultDatabase;->**(**)**
+HSPLcom/example/data/local/ClipVaultDatabase_Impl;->**(**)**
+HSPLcom/example/data/local/ClipDao_Impl;->**(**)**
+HSPLcom/example/data/local/CollectionDao_Impl;->**(**)**
+HSPLcom/example/data/repository/ClipRepository;->**(**)**
+
+# --- ViewModel & UI State Pipeline ---
+HSPLcom/example/ui/state/ClipVaultViewModel;->**(**)**
+HSPLcom/example/ui/state/ClipVaultUiState;->**(**)**
+
+# --- Theme, Navigation Shell, Home Feed & Hot Card Rendering ---
+HSPLcom/example/ui/theme/**;->**(**)**
+HSPLcom/example/ui/navigation/ClipVaultAppKt;->**(**)**
+HSPLcom/example/ui/screens/home/HomeScreenKt;->**(**)**
+HSPLcom/example/ui/components/ClipCardItemKt;->**(**)**
+HSPLcom/example/ui/components/ExpressiveComponentsKt;->**(**)**
+HSPLcom/example/ui/design/ExpressiveFloatingDockKt;->**(**)**
+HSPLcom/example/ui/design/FluidMicroInteractionsKt;->**(**)**
+HSPLcom/example/ui/design/SwipeableExpressiveClipCardKt;->**(**)**
+HSPLcom/example/ui/motion/**;->**(**)**
+
+# --- Quick Bubble Floating Overlay & Physics Engines ---
+HSPLcom/example/data/quickbubble/QuickBubbleOverlayService;->**(**)**
+HSPLcom/example/domain/quickbubble/**;->**(**)**
+HSPLcom/example/ui/quickbubble/**;->**(**)**
+HSPLcom/example/domain/motion/**;->**(**)**
+HSPLcom/example/domain/clipboard/**;->**(**)**
+HSPLcom/example/domain/tools/**;->**(**)**
+HSPLcom/example/ui/screens/tools/**;->**(**)**
+HSPLcom/example/ui/screens/clips/**;->**(**)**
+

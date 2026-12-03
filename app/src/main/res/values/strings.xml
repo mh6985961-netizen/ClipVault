@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">ClipVault</string>
+
+    <!-- Navigation Destinations -->
+    <string name="nav_home">Vault</string>
+    <string name="nav_collections">Collections</string>
+    <string name="nav_favorites">Saved</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home & Capture Status -->
+    <string name="home_subtitle">Your personal clipboard library</string>
+    <string name="capture_active">Capture Ready</string>
+    <string name="capture_paused">Capture Paused</string>
+    <string name="search_placeholder">Search clips, titles, collections…</string>
+    <string name="action_paste_clipboard">Paste</string>
+    <string name="action_new_clip">New Clip</string>
+    <string name="action_add_image">Image</string>
+    <string name="action_tools">Tools</string>
+
+    <!-- Empty States -->
+    <string name="empty_vault_title">Your Vault Is Ready</string>
+    <string name="empty_vault_body">Copy anything and open ClipVault to capture it automatically, or tap Paste or New Clip below. On Android 10+, clipboard reads only occur while ClipVault is in the foreground to protect your privacy.</string>
+    <string name="empty_search_title">No Matching Clips</string>
+    <string name="empty_search_body">Try clearing a filter or searching with a broader term.</string>
+    <string name="empty_favorites_title">No Saved Clips Yet</string>
+    <string name="empty_favorites_body">Pin important references to the top or star frequent snippets to keep them one tap away.</string>
+    <string name="empty_collections_title">No Custom Collections</string>
+    <string name="empty_collections_body">Group clips by project, receipts, links, or code snippets with custom icons and colors.</string>
+
+    <!-- Accessibility & Common Actions -->
+    <string name="cd_copy_clip">Copy clip to clipboard</string>
+    <string name="cd_pin_clip">Pin or unpin clip</string>
+    <string name="cd_favorite_clip">Favorite or unfavorite clip</string>
+    <string name="cd_more_options">More clip options</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_empty_vault_art">Illustration of neatly organized clipboard cards</string>
+    <string name="cd_sensitive_badge">Potentially sensitive content</string>
+
+    <!-- Sensitive Content Protection -->
+    <string name="sensitive_banner_title">Sensitive Content Detected</string>
+    <string name="sensitive_banner_body">This clipboard item looks like a password, verification code, payment number, or private key.</string>
+    <string name="sensitive_action_save">Save Anyway</string>
+    <string name="sensitive_action_dismiss">Discard</string>
+
+    <!-- Biometric Lock -->
+    <string name="lock_title">ClipVault Locked</string>
+    <string name="lock_subtitle">Authenticate to view your local clipboard library.</string>
+    <string name="lock_unlock_button">Unlock Vault</string>
+
+    <!-- Privacy & Platform Notice -->
+    <string name="platform_clipboard_notice">Android 10+ restricts background clipboard access to the active foreground app. ClipVault monitors your clipboard only when open—never using background polling or battery-draining services—and offers one-tap Paste anytime.</string>
+    <string name="privacy_policy_summary">ClipVault operates 100% offline. Your clipboard items, collections, and images stay exclusively on your device inside a local Room database excluded from cloud auto-backup. No analytics, tracking, or network permissions are used.</string>
+
+    <!-- Quick Paste Accessibility Service -->
+    <string name="quick_paste_accessibility_label">ClipVault Quick Paste</string>
+    <string name="quick_paste_accessibility_description">Allows ClipVault Quick Bubble to directly paste a clip you single-tap into your currently focused text field. Used strictly on demand when you tap a clip—never reads passwords, never logs keystrokes, and never leaves your device.</string>
+</resources>

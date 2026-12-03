@@ -1,0 +1,57 @@
+[
+  {
+    "test": "Spotlight Search",
+    "ok": false,
+    "detail": "EditText not found in Spotlight"
+  },
+  {
+    "test": "Create Unicode/Multiline Clip",
+    "ok": false,
+    "detail": "{'code': -32002, 'data': \"Selector [description='Vault']\", 'method': 'wait'}"
+  },
+  {
+    "test": "Saved Screen Populated",
+    "ok": false,
+    "detail": "Verified pinned/favorite clip appears in Saved"
+  },
+  {
+    "test": "Tools Tab: Codec & Hash",
+    "ok": false,
+    "detail": "Tab chip not found"
+  },
+  {
+    "test": "Tools Tab: Regex",
+    "ok": false,
+    "detail": "Tab chip not found"
+  },
+  {
+    "test": "Tools Tab: Inspect",
+    "ok": false,
+    "detail": "Tab chip not found"
+  },
+  {
+    "test": "Tools Tab: Compare",
+    "ok": false,
+    "detail": "Tab chip not found"
+  },
+  {
+    "test": "Tools Tab: QR",
+    "ok": false,
+    "detail": "Tab chip not found"
+  },
+  {
+    "test": "Tools Tab: Markdown",
+    "ok": false,
+    "detail": "Tab chip not found"
+  },
+  {
+    "test": "Light Mode Toggle",
+    "ok": true,
+    "detail": "Switched to Light Mode"
+  },
+  {
+    "test": "Quick Bubble Expanded Recent",
+    "ok": true,
+    "detail": "Expanded Quick Bubble and viewed Recent clips"
+  }
+]

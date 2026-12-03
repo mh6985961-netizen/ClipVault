@@ -1,0 +1,6 @@
+{
+  "name": "ClipVault",
+  "description": "Privacy-first Material 3 Expressive clipboard manager for capturing, organizing, searching, and transforming everything you copy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

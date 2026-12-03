@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Keep clipboard history strictly on-device; never upload to cloud backup -->
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="file" path="datastore" />
+    </cloud-backup>
+    <device-transfer>
+        <!-- Exclude clipboard database from automatic device-to-device transfer -->
+        <exclude domain="database" path="." />
+    </device-transfer>
+</data-extraction-rules>
